@@ -38,9 +38,17 @@ news_classifier/
 pip install -r requirements.txt
 ```
 
-### 2. Siapkan Dataset
-Letakkan file `final_merge_dataset.csv` di folder `data/`:
-```
+### 2. Dataset
+
+Dataset yang digunakan dalam proyek ini berasal dari Kaggle:
+
+🔗 https://www.kaggle.com/datasets/sh1zuka/indonesia-news-dataset-2024/data?select=final_merge_dataset.csv
+
+### Cara Penggunaan Dataset
+
+1. Unduh dataset dari link Kaggle di atas  
+2. Letakkan file `final_merge_dataset.csv` ke dalam folder berikut:
+```bash
 data/final_merge_dataset.csv
 ```
 
@@ -96,5 +104,3 @@ Semua parameter dapat diubah di `config.py`:
 - `TEST_SIZE` — proporsi data uji (default: 0.2)
 
 ---
-
-*Dibuat untuk keperluan tugas NLP — Leli Donaningrum*
